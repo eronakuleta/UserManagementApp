@@ -1,0 +1,61 @@
+import { StyleSheet } from "react-native";
+
+export const addUserStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#f0f2f5", 
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 20,
+  },
+  card: {
+    width: "95%",
+    backgroundColor: "#fff",
+    borderRadius: 12,
+    padding: 20,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowOffset: { width: 0, height: 3 },
+    shadowRadius: 6,
+    elevation: 4,
+  },
+  title: {
+    fontSize: 22,
+    fontWeight: "bold",
+    marginBottom: 20,
+    textAlign: "center",
+    color: "#1976D2",
+  },
+  input: {
+    backgroundColor: "#fafafa",
+    borderWidth: 1,
+    borderColor: "#ccc",
+    padding: 12,
+    borderRadius: 10,
+    marginBottom: 15,
+    fontSize: 15,
+  },
+  error: {
+    color: "red",
+    marginBottom: 10,
+    marginLeft: 5,
+    fontSize: 13,
+  },
+  button: {
+    backgroundColor: "#1976D2",
+    padding: 14,
+    borderRadius: 10,
+    alignItems: "center",
+    marginTop: 10,
+    shadowColor: "#000",
+    shadowOpacity: 0.15,
+    shadowOffset: { width: 0, height: 2 },
+    shadowRadius: 3,
+    elevation: 3,
+  },
+  buttonText: {
+    color: "#fff",
+    fontWeight: "bold",
+    fontSize: 16,
+  },
+});
